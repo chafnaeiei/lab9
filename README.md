@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: นายอภิณัฎฐกร แหมไธสงค์
+# STUDENT ID:690610799
